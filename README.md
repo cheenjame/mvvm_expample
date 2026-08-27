@@ -4,6 +4,21 @@
 
 主題是停車場的app
 
+## Google Maps API Key 設定
+
+本專案使用 Google Maps SDK，API Key **不會**放進版本控制，需在本機自行設定：
+
+- **Android**：於 `android/local.properties`（此檔已被 gitignore）新增一行：
+  ```
+  MAPS_API_KEY=你的金鑰
+  ```
+- **iOS**：複製 `ios/Runner/Secrets.example.xcconfig` 為 `ios/Runner/Secrets.xcconfig`（此檔已被 gitignore），填入：
+  ```
+  MAPS_API_KEY = 你的金鑰
+  ```
+
+建議在 Google Cloud Console 為此金鑰加上 API 限制（僅 Maps SDK）與應用程式限制（bundle ID / package name + SHA-1）。
+
 ## android展示
 
 
